@@ -1,19 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Contact Cozy Café Karachi for reservations, orders, or inquiries. Find our location, timings, and phone details — we’re always ready to serve your favorite coffee, snacks, and desserts in a cozy, welcoming space.">
+<meta name="description" content="Contact Cozy Café Karachi for reservations, orders, or inquiries. Find our location, timings, and phone details — we're always ready to serve your favorite coffee.">
 <title>Contact Cozy Café | Visit Us or Order Coffee in Karachi</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
   <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="./favicon.png">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <style>
+    /* Contact Page Specific Styles */
+    .contact-hero {
+      position: relative;
+      height: 400px;
+      background: linear-gradient(rgba(58, 35, 23, 0.7), rgba(58, 35, 23, 0.7)), url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1200') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+    
+    .contact-hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    
+    .contact-info {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 4rem 2rem;
+      background-color: #F5DEB3;
+    }
+    
+    .info-card {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      max-width: 300px;
+      transition: transform 0.3s ease;
+    }
+    
+    .info-card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .info-card i {
+      font-size: 2.5rem;
+      color: #3a2317;
+      margin-bottom: 1rem;
+    }
+    
+    .info-card h3 {
+      color: #3a2317;
+      margin-bottom: 0.5rem;
+    }
+    
+    .contact-form-section {
+      padding: 4rem 2rem;
+      background-color: bisque;
+
+    }
+    
+    .form-container {
+      max-width: 800px;
+      margin: 0 auto;
+      background-color: white;
+    }
+    
+    .form-container h2 {
+      text-align: center;
+      color: #3a2317;
+      margin-bottom: 2rem;
+    }
+    
+    #cozycafe-contact {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+    
+    #cozycafe-contact input,
+    #cozycafe-contact textarea {
+      padding: 1rem;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      font-family: inherit;
+    }
+    
+    #cozycafe-contact textarea {
+      min-height: 150px;
+      resize: vertical;
+    }
+    
+    #cozycafe-contact button {
+      padding: 1rem 2rem;
+      background-color: #3a2317;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    
+    #cozycafe-contact button:hover {
+      background-color: #5a3727;
+    }
+    
+    .success-message {
+      display: none;
+      padding: 1rem;
+      background-color: #d4edda;
+      color: #155724;
+      border-radius: 5px;
+      margin-top: 1rem;
+      text-align: center;
+    }
+    
+    .map-container {
+      padding: 4rem 2rem;
+      background-color: #f8f5f2;
+    }
+    
+    .map-container h2 {
+      text-align: center;
+      color: #3a2317;
+      margin-bottom: 2rem;
+    }
+    
+    .map-box {
+      position: relative;
+      max-width: 1000px;
+      margin: 0 auto;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+    
+    .map-box iframe {
+      width: 100%;
+      height: 400px;
+      border: none;
+    }
+    
+    .map-label {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background-color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 5px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+    
+    @media (max-width: 768px) {
+      .contact-info {
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      .contact-hero h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
 </head>
 <body>
   <!-- Header -->
    <nav class="navbar navbar-expand-lg">
     <div class="container-fluid">
       <!-- Logo -->
-      <a class="navbar-brand" href="#">
+      <a class="navbar-brand" href="./index.html">
         <img src="./cozy-cafe-logo.jpg" alt="Cozy Café official logo">
       </a>
 
@@ -45,7 +208,7 @@
   <!-- Hero Section -->
   <section class="contact-hero">
     <div class="overlay">
-      <h1>Get in Touch ☕</h1>
+      <h1>Get in Touch With Cozy Café</h1>
       <p>"Get in touch today and experience the warm hospitality of Cozy Café Karachi."</p>
     </div>
   </section>
@@ -53,21 +216,21 @@
   <!-- Contact Info -->
   <section class="contact-info">
     <div class="info-card">
-      <i class="fa-solid fa-location-dot"></i>
+      <i class="fas fa-map-marker-alt"></i>
       <h3>Visit Us</h3>
       <p>123 Coffee Street, Karachi, Pakistan</p>
     </div>
 
     <div class="info-card">
-      <i class="fa-solid fa-phone"></i>
+      <i class="fas fa-phone"></i>
       <h3>Call Us</h3>
       <p>+92 300 1234567</p>
     </div>
 
     <div class="info-card">
-      <i class="fa-solid fa-envelope"></i>
+      <i class="fas fa-envelope"></i>
       <h3>Email</h3>
-      <p>hello@cafearoma.com</p>
+      <p>hello@cozycafe.com</p>
     </div>
   </section>
 
@@ -75,32 +238,51 @@
   <section class="contact-form-section">
     <div class="form-container">
       <h2>Send Us a Message</h2>
-      <form id="cafearoma-contact">
-        <input
-          type="text"
-          name="name"
-          placeholder="Your Name"
-          required
-          oninvalid="this.setCustomValidity('☕ Please tell us your name — every guest matters at Café Aroma!')"
-          oninput="this.setCustomValidity('')"
-        />
-        <input
-          type="email"
-          name="email"
-          placeholder="Your Email"
-          required
-          oninvalid="this.setCustomValidity('📧 We’d love to reply — please enter your email!')"
-          oninput="this.setCustomValidity('')"
-        />
-        <input type="text" name="subject" placeholder="Subject" />
-        <textarea
-          name="message"
-          placeholder="Write your message..."
-          required
-          oninvalid="this.setCustomValidity('💬 Don’t be shy — we’d love to hear your thoughts!')"
-          oninput="this.setCustomValidity('')"
-        ></textarea>
-        <button type="submit">Send Message</button>
+      <form id="cozycafe-contact" novalidate>
+        <div class="mb-3">
+          <input
+            type="text"
+            name="name"
+            class="form-control"
+            placeholder="Your Name"
+            required
+          />
+          <div class="invalid-feedback">
+            Please provide your name.
+          </div>
+        </div>
+        <div class="mb-3">
+          <input
+            type="email"
+            name="email"
+            class="form-control"
+            placeholder="Your Email"
+            required
+          />
+          <div class="invalid-feedback">
+            Please provide a valid email.
+          </div>
+        </div>
+        <div class="mb-3">
+          <input 
+            type="text" 
+            name="subject" 
+            class="form-control"
+            placeholder="Subject" 
+          />
+        </div>
+        <div class="mb-3">
+          <textarea
+            name="message"
+            class="form-control"
+            placeholder="Write your message..."
+            required
+          ></textarea>
+          <div class="invalid-feedback">
+            Please provide a message.
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
       </form>
 
       <!-- Success message -->
@@ -119,37 +301,54 @@
         allowfullscreen
         loading="lazy"
       ></iframe>
-      <div class="map-label">☕ Café Aroma – Karachi</div>
+      <div class="map-label">☕ Cozy Café – Karachi</div>
     </div>
   </section>
 
   <footer class="footer">
-    <p class="quote">“Good ideas start with great coffee.” ☕</p>
-    <p class="info">© 2025 Café Aroma | Karachi, Pakistan</p>
+    <p class="quote">"Good ideas start with great coffee." ☕</p>
+    <p class="info">© 2025 Cozy Café Karachi | Karachi, Pakistan</p>
     <div class="social-icons">
       <a href="#"><i class="fab fa-instagram"></i></a>
       <a href="#"><i class="fab fa-facebook-f"></i></a>
     </div>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+  <!-- Bootstrap JS Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
-  <!-- === Custom Form Success Script === -->
+  <!-- === Custom Form Script === -->
   <script>
-    const form = document.getElementById("cafearoma-contact");
-    const successMsg = document.getElementById("success-message");
-
-    form.addEventListener("submit", function (e) {
-      e.preventDefault(); // stop page reload
-      if (form.checkValidity()) {
-        successMsg.style.display = "block";
-        form.reset();
-        setTimeout(() => {
-          successMsg.style.display = "none";
-        }, 4000);
-      } else {
-        form.reportValidity();
-      }
+    // Wait for DOM to be fully loaded
+    document.addEventListener('DOMContentLoaded', function() {
+      // Get form and success message elements
+      const form = document.getElementById("cozycafe-contact");
+      const successMsg = document.getElementById("success-message");
+      
+      // Add submit event listener to form
+      form.addEventListener("submit", function(event) {
+        // Prevent default form submission
+        event.preventDefault();
+        event.stopPropagation();
+        
+        // Check if form is valid
+        if (form.checkValidity()) {
+          // Show success message
+          successMsg.style.display = "block";
+          
+          // Reset form
+          form.reset();
+          form.classList.remove('was-validated');
+          
+          // Hide success message after 4 seconds
+          setTimeout(function() {
+            successMsg.style.display = "none";
+          }, 4000);
+        } else {
+          // Add Bootstrap validation classes
+          form.classList.add('was-validated');
+        }
+      });
     });
   </script>
 </body>
